@@ -1,0 +1,6 @@
+# SEO Web Crawler Rules for mapstours.uk
+User-agent: *
+Allow: /
+
+# Sitemap Location (will be configured upon domain deployment)
+Sitemap: https://mapstours.org/sitemap.xml
